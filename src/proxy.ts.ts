@@ -4,7 +4,8 @@ import { jwtVerify } from "jose";
 
 const secret = new TextEncoder().encode(process.env.JWT_SECRET || "dev-secret-change-me");
 
-export async function middleware(request: NextRequest) {
+// Renamed function from 'middleware' to 'proxy' to match Next.js 16+ standards
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   if (pathname.startsWith("/admin") && !pathname.startsWith("/admin/login")) {

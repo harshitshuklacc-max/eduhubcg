@@ -3,8 +3,9 @@ import path from "path";
 
 const PUBLIC = path.join(process.cwd(), "public");
 
-const LOGO_CANDIDATES = ["logo.png", "logo.jpg", "logo.jpeg", "logo.webp", "logo.svg"];
-const BUILDING_CANDIDATES = ["building-1.jpg", "building-1.png", "building-1.jpeg", "building-1.webp", "building.jpg", "building.png", "building-1.svg"];
+// Added 'export' to fix the Next.js compilation errors
+export const LOGO_CANDIDATES = ["logo.png", "logo.jpg", "logo.jpeg", "logo.webp", "logo.svg"];
+export const BUILDING_CANDIDATES = ["building-1.jpg", "building-1.png", "building-1.jpeg", "building-1.webp", "building.jpg", "building.png", "building-1.svg"];
 
 export function findPublicFile(candidates: string[]) {
   for (const file of candidates) {
@@ -31,4 +32,3 @@ export function getLocalLogoPath() {
 export function getLocalBuildingPath() {
   return findPublicFile(BUILDING_CANDIDATES);
 }
-
