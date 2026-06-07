@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-brand: #0ea5e9;
+  --color-sky-dark: #0284c7;
+  --color-sky-light: #e0f2fe;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100;
+}
+
+.gradient-sky {
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 50%, #0369a1 100%);
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-bold text-sky-900 dark:text-white mb-4;
+}
+
+.section-subtitle {
+  @apply text-sky-600 dark:text-sky-300 text-lg mb-8;
+}
